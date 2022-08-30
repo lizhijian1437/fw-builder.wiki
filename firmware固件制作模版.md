@@ -3,7 +3,7 @@
 ```
 .
 ├── build #该目录是结果输出目录，动态生成
-│   └── template
+│   └── nodes
 │       ├── example #该目录的名称与根目录名称相同
 │       │   ├── image
 │       │   ├── ipk_install
@@ -45,6 +45,9 @@ OPKG_RMPKG_LIST := [
     package2
 ]
 
+#设置固件大小，如果不设置则使用文件原始大小
+FIRMWARE_SIZE := 33554432
+
 #分区表编写，制作固件，该案例中生成的固件会在build/template/example/image
 PARTITION := [
     #FILL表示段间填充，第二个参数表示填充的值
@@ -65,8 +68,8 @@ TRACE := {
 #PACKAGE的版本是必填参数
 PACKAGE_VERSION := v1
 
-#若输出目录是${FBAU_IPK_INSTALL_DIR}，则表明安装进rootfs，若不填默认是build/template/example/out
-PACKAGE_OUT := ${FBAU_IPK_INSTALL_DIR}
+#若输出目录是${FBAU_IPK_TO_ROOTFS}，则表明安装进rootfs，若不填默认是build/template/example/out
+PACKAGE_OUT := ${FBAU_IPK_TO_ROOTFS}
 
 #包管理使用的是opkg，需要提供安装包的架构
 ARCH := arm_cortex-a9+neon
