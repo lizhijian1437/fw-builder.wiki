@@ -54,3 +54,5 @@ FBAU_CURRENT_NODE_PATH: 当前工作节点的目录(当节点工作时，工作�
 FBAU_CURRENT_NODE_NAME: 当前工作节点的名称
 
 FBAU_CURRENT_NODE_BUILD: 当前节点输出目录
+
+FBAU_BUILD_SCRIPT: build.sh脚本，支持嵌套构建
