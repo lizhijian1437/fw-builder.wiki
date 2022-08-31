@@ -6,11 +6,13 @@
 
 ## 可使用的API
 
-fw-build/base.sh 提供了基础工具接口
+fw-build/scripts/base.sh 提供了基础工具接口
 
-fw-build/parser.sh 提供了基础解析接口
+fw-build/scripts/parser.sh 提供了基础解析接口
 
-fw-build/fbc.sh 提供了fw-build的配置接口 
+fw-build/scripts/fbc.sh 提供了fw-build的配置接口 
+
+fw-build/scripts/jshn.sh 提供了json的操作接口 
 
 ## 配置支持的格式
 
