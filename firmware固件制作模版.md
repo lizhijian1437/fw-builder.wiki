@@ -78,7 +78,7 @@ TOOLCHAIN := openwrt_arm_cortex-a9+neon
 
 TRACE := {
     echo "$1"
-    if [ "$1" == "IPK_BUILD_BEGIN" ];then
+    if [ "$1" == "PKG_BUILD_BEGIN" ];then
         #FBAU_IPK_ROOT是ipk包的根目录
         cp file ${FBAU_IPK_ROOT}
     fi
